@@ -1,0 +1,11 @@
+node_modules
+dist
+__pycache__
+*.db
+.env
+.pytest_cache
+
+# Python virtual environment
+venv/
+.venv/
+*.pyc
