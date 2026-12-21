@@ -80,25 +80,27 @@ campusconnect/
 **Requirements:** Python 3.10+, Node.js 18+ (LTS), and Chrome or Edge.
 
 ### Windows 11 (PowerShell), two terminals
-```
-# Terminal 1 - backend
+
+**Terminal 1 – Backend**
+
+```powershell
 cd backend
 py -m venv venv
-venv\Scripts\Activate.ps1          # if blocked: Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
-pip install -r requirements.txt
-python app.py                       # API on http://127.0.0.1:5000
+venv\Scripts\python.exe -m pip install -r requirements.txt
+venv\Scripts\python.exe app.py
+```
 
-# Terminal 2 - frontend
+**Terminal 2 – Frontend**
+
+```powershell
 cd frontend
-npm install
-npm run dev                         # open http://localhost:5173
+npm.cmd install
+npm.cmd run dev
 ```
-### macOS / Linux
-```
-cd backend && python3 -m venv venv && source venv/bin/activate && pip install -r requirements.txt && python app.py
-cd frontend && npm install && npm run dev
-```
-Open **http://localhost:5173**. The frontend forwards `/api` requests to Flask on port 5000. The SQLite database is created and filled with the demo FAQs automatically on first start (delete `backend/campusconnect.db` to re-seed).
+
+Open http://localhost:5173 in your browser.
+
+The backend API runs on http://127.0.0.1:5000.
 
 ### Tests
 ```
