@@ -133,6 +133,10 @@ Measured with `eval_threshold.py` (182 real questions, 29 off-topic, 60 FAQs): a
 
 Other limitations: voice features depend on the browser and installed voices; the Hindi and Kannada text was not reviewed by a native speaker; the institution and every answer are fictional demonstration content; the database layer is plain `sqlite3`, not an ORM; matching is lexical (TF-IDF), not true semantic understanding.
 
+**Scope of the Chatbot**
+
+CampusConnect is designed specifically to answer campus-related questions about admissions, academics, fees, examinations, hostel facilities and student services. It is not a general-purpose chatbot and may not provide answers to unrelated or out-of-scope questions. Questions that do not match the available FAQs with sufficient confidence receive a fallback response.
+
 ## 12. Future enhancements (not implemented)
 Admin dashboard and authentication, FAQ management UI, analytics, automatic FAQ generation, college-database integration, more languages, sentence-embedding semantic search, personalised assistance.
 
