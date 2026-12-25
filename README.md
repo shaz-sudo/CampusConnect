@@ -2,6 +2,7 @@
 *Your Campus Questions, Answered Intelligently.* A CodeAlpha internship project. **All data is demonstration data for the fictional CampusConnect University.**
 
 **Github Repository:** [CampusConnect](https://github.com/shaz-sudo/CampusConnect)
+**Live Demo:** [CampusConnect – Try it here](https://campus-connect-one-ruddy.vercel.app/)
 
 > **Demo content notice.** CampusConnect University is **fictional**. All 60 FAQs (in English, Hindi and Kannada), including every office, policy, procedure and answer, are **illustrative demonstration content** written for this internship project. They are not real institutional information. Each stored answer ends with "(Demo data)" and the website repeats this notice in the chat, Explorer, About page and footer.
 
